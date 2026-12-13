@@ -3,7 +3,7 @@
 
 package:
   name: r-searcher
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cb0537955a2dc1a3023c90b1bc8e57c2b2da451ad50aabd04f87157fea970226
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
